@@ -98,7 +98,7 @@ while True:
         frame = picam2.capture_array()
         frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
         frame = cv2.flip(frame,0) #flipping the frame due to camera being mounted upside down
-        
+        frame = cv2.flip(frame,1)
         hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
         
         mask1 = cv2.inRange(hsv, lower_red1, upper_red1)
