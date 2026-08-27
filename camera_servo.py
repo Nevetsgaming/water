@@ -240,6 +240,7 @@ while True:
         frame = picam2.capture_array()
         frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
         frame = cv2.flip(frame, 0)
+        frame = cv2.flip(frame, 1)
         cam_cent_x = frame.shape[1] // 2
         cam_cent_y = frame.shape[0] // 2
         cv2.circle(frame, (cam_cent_x,cam_cent_y),5, (255,0,0) , -1)
