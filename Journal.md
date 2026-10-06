@@ -104,7 +104,9 @@ Cleaned up the code. It was mostly one giant while loop, so I split it into func
 
 ## August — Printing and assembly
 
-*[Fill in from photos or memory: printing the parts, putting them together, any fit issues, and anything you had to change or reprint.]*
+Started printing the parts and assembling piece by piece. Had to find a better placement and design for the camera setup.
+Assembled using nuts and bolts.
+Also tested the pump mechanism with the mosfet and bought a nozzle which I designed around.
 
 ## August 27
 
