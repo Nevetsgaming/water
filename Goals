@@ -1,0 +1,19 @@
+Inspiration
+https://neilbirtles.github.io/WaterAutoTurret/
+ A little bigger than what we want to make, with lots of 3-D printed parts
+https://courses.ece.cornell.edu/ece5990/ECE5725_Spring2018_Projects/fy57_xz522_AutoTurret/index.html#three 
+Basically what we want to make, but instead of shooting rubber bands, we shoot water
+Key Components 
+
+Camera + Thermal
+AI Camera, which will make the program much faster. The thermal camera spots the regions which are above a certain threshold in temperature, and the turret aims towards that area. The regular camera then takes over and checks if the spot looks like a fire/ember. 
+
+Tracking software - computer vision 
+Start with the OpenCV model on a laptop camera, and when parts arrive, integrate panning and tilting with the camera.
+
+
+Panning and tilting 
+How do we get the turret to turn in the x-y direction and also tilt up-down
+
+Pump + Shooting
+Connect a pump and use a solenoid valve to control firing. Nozzle size can be adjusted to increase the speed of water shot out. - Test different nozzle sizes for different results
